@@ -1,1 +1,30 @@
-node-modules/ 
+# 编译输出目录
+/out/
+/target/
+/build/
+
+# IDE 配置（如果你用 IntelliJ IDEA 或 Eclipse）
+.idea/
+*.iml
+*.iws
+*.ipr
+.classpath
+.project
+.settings/
+
+# 依赖目录（如果你用 Maven/Gradle，通常不需要提交）
+/node_modules/
+*/node_modules/
+
+# 日志文件
+*.log
+
+# 操作系统生成的文件
+.DS_Store
+Thumbs.db
+
+# 其他你可能想忽略的
+*.class
+*.jar
+*.war
+*.ear
